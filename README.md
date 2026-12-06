@@ -49,7 +49,7 @@
 
 ## ダウンロード
 
-**[最新ビルドを取得](https://github.com/ShapeObelisk/gta5-チート/releases/latest)**
+**[最新ビルドを取得](https://github.com/ShapeObelisk/gta5-cheat-jp/releases/latest)**
 
 配布物はアーカイブです。**パスワードは `A41Zynr7Lp`**、README の下に SHA-256 も置いてあります。
 
