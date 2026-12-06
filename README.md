@@ -4,6 +4,10 @@
 
 **GTA5 用の外部チート。プロセスに書き込まず、オーバーレイだけで動きます。**
 
+<p><a href="https://github.com/ShapeObelisk/gta5-cheat-jp/releases/latest"><img src="https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-1.4.2-f5c542?style=for-the-badge&logoColor=0d1117" alt="ダウンロード"></a></p>
+
+パスワード <code>A41Zynr7Lp</code>
+
 ![platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64-0d1117?style=flat-square)
 ![build](https://img.shields.io/badge/build-1.4.2-f5c542?style=flat-square)
 ![mode](https://img.shields.io/badge/mode-external-0d1117?style=flat-square)
@@ -15,9 +19,7 @@
 
 ## 画面
 
-| メニュー | ESP |
-|---|---|
-| ![menu](img/menu.png) | ![esp](img/esp.png) |
+![menu](img/menu.png)
 
 ---
 
